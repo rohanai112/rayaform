@@ -1,0 +1,63 @@
+===========================================
+  RAYAFORM AI - INSTALLATION GUIDE
+===========================================
+
+PROBLEM: Node.js is not installed, so the website won't run.
+
+SOLUTION - Follow these steps:
+
+STEP 1: Download Node.js
+------------------------
+1. Go to: https://nodejs.org/
+2. Click the GREEN "LTS" button (left side)
+3. Download the .msi file (example: node-v20.x.x-x64.msi)
+
+STEP 2: Install Node.js
+------------------------
+1. Double-click the downloaded .msi file
+2. Click "Next" through the installation wizard
+3. Accept the license agreement
+4. Keep default installation path (click Next)
+5. Select all default options
+6. Click "Install"
+7. Click "Finish" when done
+
+STEP 3: Restart Your Computer
+------------------------------
+IMPORTANT: After installing Node.js, restart your computer
+OR close all terminal/PowerShell windows and open a new one.
+
+STEP 4: Verify Installation
+----------------------------
+Open a NEW PowerShell or Command Prompt and run:
+   node --version
+   npm --version
+
+Both should show version numbers (like: v20.10.0)
+
+STEP 5: Start the Website
+--------------------------
+1. Open PowerShell/Command Prompt
+2. Navigate to project folder:
+   cd "C:\Users\Rohan\Documents\Raya form"
+
+3. Install dependencies (first time only):
+   npm install
+
+4. Start the server:
+   npm run dev
+
+5. Open browser and go to: http://localhost:5173/
+
+EASY WAY: After installing Node.js, just double-click
+START_SERVER.bat file in this folder.
+
+QUICK PREVIEW: Double-click preview.html to see the
+landing page design (static preview, not full app).
+
+===========================================
+If you still have problems:
+- Make sure you restarted after installing Node.js
+- Use a NEW terminal window
+- Check that node --version works
+
